@@ -1,0 +1,64 @@
+# Root gitignore for Python backend + Next.js frontend
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/.vercel/
+frontend/out/
+frontend/.turbo/
+frontend/.eslintcache
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+.envrc
+.mypy_cache/
+.pytype/
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Backend runtime outputs
+backend/tmp/
+backend/assets/*.mp4
+backend/assets/*.mov
+backend/assets/*.avi
+backend/assets/*.mkv
+backend/assets/*.mp3
+backend/assets/*.wav
+
+# Frontend build artifacts
+frontend/.next/cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# Misc
+*.local
+*.cache/

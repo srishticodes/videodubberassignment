@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.eggs/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.pytype/
+.coverage*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Runtime outputs
+/tmp/
+/tmp/**
+assets/*.mp4
+assets/*.mov
+assets/*.avi
+assets/*.mkv
+assets/*.mp3
+assets/*.wav
+
+# Node (backend scripts/tools)
+node_modules/
+package-lock.json
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
